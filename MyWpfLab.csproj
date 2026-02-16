@@ -1,0 +1,9 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net7.0-windows</TargetFramework>  <!-- або net6.0-windows -->
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+</Project>

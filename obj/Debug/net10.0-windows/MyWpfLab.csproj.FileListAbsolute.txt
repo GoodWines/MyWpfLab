@@ -1,0 +1,2 @@
+G:\SLAVKA\Education\thirdcourse2\Декларативне програмування графічних інтерфейсів\lab2\LabForms\MyWpfLab\obj\Debug\net10.0-windows\App.g.cs
+G:\SLAVKA\Education\thirdcourse2\Декларативне програмування графічних інтерфейсів\lab2\LabForms\MyWpfLab\obj\Debug\net10.0-windows\MyWpfLab_MarkupCompile.cache

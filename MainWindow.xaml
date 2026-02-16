@@ -1,0 +1,35 @@
+﻿<Window x:Class="MyWpfLab.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="MainWindow"
+        Height="250" Width="400">
+    
+    <Grid ShowGridLines="True">
+        <!-- Визначення рядків -->
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />       <!-- перший рядок -->
+            <RowDefinition Height="4*" />     <!-- другий рядок -->
+            <RowDefinition Height="Auto" />   <!-- третій рядок -->
+        </Grid.RowDefinitions>
+
+        <!-- Визначення стовпців -->
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition />
+            <ColumnDefinition />              <!-- другий стовпець -->
+            <ColumnDefinition />
+        </Grid.ColumnDefinitions>
+
+        <!-- Заголовок тексту (Label) у першому рядку другого стовпця -->
+        <Label Grid.Row="0" Grid.Column="1" Content="Label" 
+               HorizontalAlignment="Center" VerticalAlignment="Center" FontWeight="Bold" FontSize="14"/>
+
+        <!-- Поле TextBox у другому рядку першого стовпця -->
+        <Label Grid.Row="1" Grid.Column="0" Content="Text:"/>
+        <TextBox Grid.Row="1" Grid.Column="1"/>
+
+        <!-- Кнопка посередині третього рядка другого стовпця -->
+        <Button Grid.Row="2" Grid.Column="1" Content="Button" 
+                HorizontalAlignment="Center" VerticalAlignment="Center" Width="100"/>
+    </Grid>
+</Window>
+
