@@ -1,9 +1,18 @@
-﻿<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    <TargetFramework>net7.0-windows</TargetFramework>  <!-- або net6.0-windows -->
+    <TargetFramework>net8.0-windows</TargetFramework>  <!-- або net6.0-windows -->
     <UseWPF>true</UseWPF>
   </PropertyGroup>
+
+<ItemGroup>
+  <!-- Include all PNG images from the images folder and copy them to the output so XAML
+       can load them at runtime via relative paths like "images/open.png". -->
+  <Content Include="images\*.png">
+    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+  </Content>
+</ItemGroup>
+
 
 </Project>
