@@ -2,13 +2,13 @@
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         Title="TextEditor"
-        Height="400"
-        Width="600"
+        Height="450"
+        Width="700"
         WindowStartupLocation="CenterScreen">
 
     <Grid>
 
-        <!-- Загальний фон -->
+        <!-- Градієнтний фон -->
         <Grid.Background>
             <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
                 <GradientStop Color="#FF8EE000" Offset="0"/>
@@ -24,11 +24,11 @@
 
         <!-- Верхня панель -->
         <Border Grid.Row="0"
-                BorderBrush="#FFCBBEBE"
-                BorderThickness="2"
-                CornerRadius="10"
                 Margin="10"
-                Padding="5">
+                Padding="5"
+                CornerRadius="10"
+                BorderBrush="White"
+                BorderThickness="2">
 
             <Border.Background>
                 <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
@@ -38,24 +38,52 @@
                 </LinearGradientBrush>
             </Border.Background>
 
-            <StackPanel Orientation="Horizontal" HorizontalAlignment="Left">
+            <StackPanel Orientation="Horizontal">
 
-                <Button ToolTip="Відкрити"> <Image x:Name="imgOpen" Source="images/open.png" Width="40" Height="40"/>
-                </Button> <Button ToolTip="Стерти"> <Image x:Name="imgClear" Source="images/clear.png" Width="40" Height="40"/>
-                </Button> <Button ToolTip="Копіювати"> <Image x:Name="imgCopy" Source="images/copy.png" Width="40" Height="40"/>
-                </Button> <Button ToolTip="Вставити"> <Image x:Name="imgPaste" Source="images/paste.png" Width="40" Height="40"/>
+                <Button ToolTip="Відкрити"
+                        Command="Open"
+                        Margin="5">
+                    <Image Source="images/open.png"
+                           Width="40"
+                           Height="40"/>
+                </Button>
+
+                <Button ToolTip="Стерти"
+                        Command="New"
+                        Margin="5">
+                    <Image Source="images/clear.png"
+                           Width="40"
+                           Height="40"/>
+                </Button>
+
+                <Button ToolTip="Копіювати"
+                        Command="Copy"
+                        CommandTarget="{Binding ElementName=txtEditor}"
+                        Margin="5">
+                    <Image Source="images/copy.png"
+                           Width="40"
+                           Height="40"/>
+                </Button>
+
+                <Button ToolTip="Вставити"
+                        Command="Paste"
+                        CommandTarget="{Binding ElementName=txtEditor}"
+                        Margin="5">
+                    <Image Source="images/paste.png"
+                           Width="40"
+                           Height="40"/>
                 </Button>
 
             </StackPanel>
         </Border>
 
-        <!-- Нижня панель -->
+        <!-- Нижня частина -->
         <Border Grid.Row="1"
-                BorderBrush="#FFCBBEBE"
-                BorderThickness="2"
-                CornerRadius="10"
                 Margin="10"
-                Padding="10">
+                Padding="10"
+                CornerRadius="10"
+                BorderBrush="White"
+                BorderThickness="2">
 
             <Border.Background>
                 <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
@@ -71,25 +99,35 @@
                     <RowDefinition Height="Auto"/>
                 </Grid.RowDefinitions>
 
-                <!-- Текстове поле -->
                 <TextBox x:Name="txtEditor"
                          Grid.Row="0"
-                         VerticalScrollBarVisibility="Auto"
                          AcceptsReturn="True"
                          TextWrapping="Wrap"
+                         VerticalScrollBarVisibility="Auto"
                          Margin="5"
-                         Background="#FFF5F5F5"
-                         BorderBrush="Gray"
-                         BorderThickness="1"/>
+                         FontSize="{Binding ElementName=fontSlider, Path=Value, UpdateSourceTrigger=PropertyChanged}"
+                         Background="#FFF2F2F2"/>
 
-                <!-- Кнопка OK -->
-                <Button x:Name="btnOK"
-                        Grid.Row="1"
-                        Content="OK"
-                        Width="80"
-                        Height="30"
-                        HorizontalAlignment="Center"
-                        Margin="5"/>
+                <DockPanel Grid.Row="1" Margin="5">
+
+                    <Label Content="Розмір шрифту:"
+                           VerticalAlignment="Center"/>
+
+                    <Slider x:Name="fontSlider"
+                            Minimum="12"
+                            Maximum="100"
+                            Value="20"
+                            MinWidth="150"
+                            Margin="10,0"/>
+
+                    <Button Content="OK"
+                            Width="80"
+                            Height="30"
+                            Margin="20,0,0,0"
+                            Command="Save"
+                            HorizontalAlignment="Right"/>
+
+                </DockPanel>
 
             </Grid>
         </Border>
