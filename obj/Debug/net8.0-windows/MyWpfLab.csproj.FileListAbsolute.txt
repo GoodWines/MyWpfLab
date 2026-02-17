@@ -22,3 +22,4 @@ G:\SLAVKA\Education\thirdcourse2\Декларативне програмуван
 G:\SLAVKA\Education\thirdcourse2\Декларативне програмування графічних інтерфейсів\lab2\LabForms\MyWpfLab\bin\Debug\net8.0-windows\images\copy.png
 G:\SLAVKA\Education\thirdcourse2\Декларативне програмування графічних інтерфейсів\lab2\LabForms\MyWpfLab\bin\Debug\net8.0-windows\images\paste.png
 g:\SLAVKA\Education\thirdcourse2\Декларативне програмування графічних інтерфейсів\lab2\LabForms\MyWpfLab\obj\Debug\net8.0-windows\MyWpfLab_Content.g.cs
+G:\SLAVKA\Education\thirdcourse2\Декларативне програмування графічних інтерфейсів\lab2\LabForms\MyWpfLab\obj\Debug\net8.0-windows\MyWpfLab.sourcelink.json

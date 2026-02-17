@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MyWpfLab")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e08e2de8a1ad8b3eaa77ec1f6d7c0b8ab357ab8e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7ec6b664fdb3e16761197bfffcba1e068c3e7a1f")]
 [assembly: System.Reflection.AssemblyProductAttribute("MyWpfLab")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MyWpfLab")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
